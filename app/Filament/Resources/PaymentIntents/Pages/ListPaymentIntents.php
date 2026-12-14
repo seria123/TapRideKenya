@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Filament\Resources\PaymentIntents\Pages;
+
+use App\Filament\Resources\PaymentIntents\PaymentIntentResource;
+use Filament\Actions\CreateAction;
+use Filament\Resources\Pages\ListRecords;
+
+class ListPaymentIntents extends ListRecords
+{
+    protected static string $resource = PaymentIntentResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            CreateAction::make(),
+        ];
+    }
+}
